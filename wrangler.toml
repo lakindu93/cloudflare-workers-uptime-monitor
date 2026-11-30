@@ -1,0 +1,16 @@
+name = "uptime-status"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = false
+
+routes = [
+  { pattern = "status.example.com", custom_domain = true }
+]
+
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "uptime-status"
+database_id = "PASTE-YOUR-DATABASE-ID-HERE"
